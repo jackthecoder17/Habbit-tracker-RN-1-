@@ -5,25 +5,42 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+/** Primary accent — teal, works on warm neutrals */
+const tintLight = '#0F766E';
+const tintDark = '#5EEAD4';
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    text: '#141816',
+    textSecondary: '#5C6560',
+    background: '#EDEAE3',
+    card: '#FFFFFF',
+    cardMuted: '#F5F2EC',
+    border: '#D4CFC5',
+    tint: tintLight,
+    icon: '#6B7672',
+    tabIconDefault: '#8A928E',
+    tabIconSelected: tintLight,
+    streak: '#D94F1C',
+    streakMuted: '#FDF6F2',
+    tabBar: '#FAF8F4',
+    success: '#0F766E',
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    text: '#E6EBE8',
+    textSecondary: '#9BA8A2',
+    background: '#0C0F0E',
+    card: '#151A18',
+    cardMuted: '#1B2220',
+    border: '#2E3834',
+    tint: tintDark,
+    icon: '#8B9691',
+    tabIconDefault: '#6D7672',
+    tabIconSelected: tintDark,
+    streak: '#FF8A65',
+    streakMuted: '#2A1E1A',
+    tabBar: '#101514',
+    success: '#5EEAD4',
   },
 };
 
